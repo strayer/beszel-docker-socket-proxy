@@ -26,7 +26,7 @@ import (
 
 // fixtureImage is the image used for the fixture containers.
 // renovate: datasource=docker depName=alpine
-const fixtureImage = "alpine:3.24.4"
+const fixtureImage = "alpine:3.25.0"
 
 const maxBody = 32 << 20
 
